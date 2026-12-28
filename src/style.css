@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("./fonts/schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marcellus";
+  src: url("./fonts/marcellus.woff2") format("woff2");
+  font-display: swap;
+}
+
+html { scroll-behavior: smooth; }
+
+/* Shown until the 3D scene is ready, and instead of it if 3D is not available */
+body { background: linear-gradient(#dd8063, #f8d0ac 54%, #9c3f3f 60%, #35142f 85%, #1a1026); }
+
+/* The scene stays still behind the page. "pan-y" keeps normal scrolling on phones. */
+.world { position: fixed !important; inset: 0; z-index: 0; touch-action: pan-y; cursor: grab; }
+.world:active { cursor: grabbing; }
+.world canvas { touch-action: pan-y !important; animation: appear 0.9s ease-out; }
+
+@keyframes appear { from { opacity: 0; } }
+
+#leader-line { position: fixed; inset: 0; z-index: 1; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+#leader-line path { fill: none; stroke: #2a1a2e; stroke-width: 2; opacity: 0.75; }
+#leader-line circle { fill: #2a1a2e; }
+
+/* Lies over a project's picture and planet, so a click there opens the project */
+.scene-link { position: fixed; top: 0; left: 0; z-index: 1; display: none; }
+
+/* Empty areas of the page let clicks through to the scene */
+.page { position: relative; z-index: 1; pointer-events: none; }
+.page a, .page button, .page iframe, .page .solid { pointer-events: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .world canvas { animation: none; }
+}
