@@ -73,6 +73,8 @@ The trade-off: 3D code is large, about 250 KB compressed, so this scores lower o
 - `public/_headers` adds more safety headers on hosts that read it, such as Netlify and Cloudflare Pages.
 - The email address is public on purpose, so expect some spam.
 
-## Publish with GitHub Pages
+## Published with GitHub Pages
 
-In the repository, open Settings > Pages and set Source to "GitHub Actions". Then open Actions > Deploy to GitHub Pages and choose "Run workflow".
+The site is at https://bhardwaj321123.github.io/portfolio-website/. Every push to `main` builds and publishes it again (`.github/workflows/deploy.yml`).
+
+This needs one setting, once: in the repository, open Settings > Pages and set Source to "GitHub Actions".

@@ -1,7 +1,9 @@
-# Builds the site and publishes it to GitHub Pages when started from the Actions tab.
+# Builds the site and publishes it to GitHub Pages on every push to main.
 name: Deploy to GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

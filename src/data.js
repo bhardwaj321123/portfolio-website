@@ -4,7 +4,7 @@
 export const contacts = [
   { label: "bhardwajaditya661@gmail.com", url: "mailto:bhardwajaditya661@gmail.com" },
   { label: "GitHub", url: "https://github.com/bhardwaj321123" },
-  { label: "LinkedIn", url: "https://www.linkedin.com/in/aditya-bhardwaj-715557375" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/aditya-715557375/" },
 ];
 
 export const projects = [

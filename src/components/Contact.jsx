@@ -24,7 +24,7 @@ export default function Contact() {
         </Link>
         <Box sx={{ mt: 3.5, display: "flex", justifyContent: "center", gap: 1.5 }}>
           {others.map(({ label, url }) => (
-            <Button key={label} href={url} variant="contained" color="secondary">{label}</Button>
+            <Button key={label} href={url} target="_blank" rel="noopener" variant="contained" color="secondary">{label}</Button>
           ))}
         </Box>
       </Container>
