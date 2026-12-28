@@ -57,8 +57,8 @@ export default function App() {
       </svg>
       {/* Real links that PageLink.jsx lays over each project's picture and planet.
           Hidden from keyboards and screen readers, which have the same link in the text. */}
-      {projects.filter((project) => project.demoUrl).map(({ planet, demoUrl }) => (
-        <a key={planet} id={`open-${planet}`} className="scene-link" href={demoUrl} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" draggable={false} />
+      {projects.filter((project) => project.codeUrl).map(({ planet, codeUrl }) => (
+        <a key={planet} id={`open-${planet}`} className="scene-link" href={codeUrl} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" draggable={false} />
       ))}
       <Box className="page">
         <Header />

@@ -9,7 +9,7 @@ I lost the source of my first version with an old laptop, so this is a fresh reb
 - Scroll: one camera flies through one scene, from day to night
 - Drag the machine to spin it, or click the sun to give it a push
 - Move "Speed up time" and watch the motion blur
-- Click a planet to go to its project, or point at a skill to find its bead
+- Click a planet to go to its project, click its picture to open its code on GitHub, or point at a skill to find its bead
 
 ## Stack
 
@@ -39,7 +39,7 @@ npm run dev
 | `src/world/World.jsx` | Puts the 3D scene together, and handles dragging |
 | `src/world/Sun.jsx`, `Planets.jsx`, `Dial.jsx` | The parts of the machine |
 | `src/world/Plate.jsx` | A project's screenshot, hung on the machine in a brass frame |
-| `src/world/PageLink.jsx` | Moves the text with the camera, draws the line from a planet to its title, and lays the demo link over its picture |
+| `src/world/PageLink.jsx` | Moves the text with the camera, draws the line from a planet to its title, and lays the GitHub link over its picture |
 | `src/world/shots.js` | One camera position per section |
 | `src/world/CameraRig.jsx` | Moves the camera between them |
 | `src/world/MotionBlur.jsx` | The motion blur |

@@ -4,11 +4,11 @@ import Link from "@mui/material/Link";
 import Typography from "@mui/material/Typography";
 import Section, { Rule } from "./Section.jsx";
 
-export default function Project({ planet, side, title, summary, features, stack, codeUrl, demoUrl }) {
+export default function Project({ planet, side, title, summary, features, stack, codeUrl }) {
   return (
     <Section id={planet} side={side}>
       <Typography variant="h2">
-        {demoUrl ? <Link href={demoUrl} target="_blank" rel="noopener" color="inherit" underline="hover">{title}</Link> : title}
+        {codeUrl ? <Link href={codeUrl} target="_blank" rel="noopener" color="inherit" underline="hover">{title}</Link> : title}
       </Typography>
       <Rule />
       <Typography variant="subtitle1" component="p">{summary}</Typography>
@@ -19,9 +19,8 @@ export default function Project({ planet, side, title, summary, features, stack,
       </Box>
       <Typography sx={{ fontWeight: 700 }}>{stack.join(", ")}</Typography>
       <Box sx={{ mt: 3, display: "flex", flexWrap: "wrap", alignItems: "center", gap: 2 }}>
-        {demoUrl && <Button variant="contained" href={demoUrl} target="_blank" rel="noopener">Open the demo</Button>}
         {codeUrl ? (
-          <Button variant="outlined" href={codeUrl}>View the code</Button>
+          <Button variant="contained" href={codeUrl} target="_blank" rel="noopener">View on GitHub</Button>
         ) : (
           <Typography sx={{ fontWeight: 600 }}>Code link coming soon</Typography>
         )}

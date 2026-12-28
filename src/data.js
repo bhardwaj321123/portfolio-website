@@ -1,5 +1,5 @@
 // All the text that is likely to change lives here.
-// While codeUrl is null, the page says "Code link coming soon". While demoUrl is null, there is no demo button.
+// codeUrl is where a click on a project leads. While it is null, the page says "Code link coming soon".
 
 export const contacts = [
   { label: "bhardwajaditya661@gmail.com", url: "mailto:bhardwajaditya661@gmail.com" },
@@ -21,7 +21,6 @@ export const projects = [
     stack: ["React", "Bootstrap", "Node.js", "Express", "MySQL"],
     image: "images/finance-dashboard.webp",
     codeUrl: "https://github.com/bhardwaj321123/personal-finance-dashboard",
-    demoUrl: null,
   },
   {
     title: "School Management Web App",
@@ -36,7 +35,6 @@ export const projects = [
     stack: ["React", "Bootstrap", "Three.js", "Node.js", "Express", "MySQL"],
     image: "images/school-management.webp",
     codeUrl: "https://github.com/bhardwaj321123/school-management",
-    demoUrl: null,
   },
   {
     title: "This website",
